@@ -1,0 +1,11 @@
+{
+  "target": 10.5,
+  "voice": "af_heart",
+  "speed": 0.965,
+  "say": {},
+  "scenes": [
+    {"name": "hook", "energy": 1, "lines": [["Stop scrolling for a second.", 0.7]], "sfx": [["scrolling", "boom"]]},
+    {"name": "t1", "energy": 3, "lines": [["This is the feature you came here to see, working for real.", 0.7]], "sfx": [["feature", "pop"]]},
+    {"name": "end", "energy": 3, "lines": [["Try it free, today.", 0]], "sfx": [["free", "rise"], ["today", "ding"]]}
+  ]
+}
