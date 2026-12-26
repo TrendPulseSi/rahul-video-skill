@@ -198,6 +198,8 @@ That renders the starter once you remove its phone scene, or write `clips.mjs` a
 
 Copyright 2026 Rahul, Goldmine Management Inc.
 
+**Made with [Claude](https://claude.com).** Rahul directed it. Claude wrote the code, the reel and this page.
+
 Voice by [Kokoro](https://github.com/thewh1teagle/kokoro-onnx). Type set in Anybody and Hanken Grotesk.
 
 <p align="center"><b>Find your next idea at <a href="https://www.trendpulse.si/?utm_source=github&utm_medium=readme&utm_campaign=footer">www.trendpulse.si</a></b><br>Thank Rahul by following Goldmine Management Inc and TrendPulse.si on Instagram and Facebook</p>
