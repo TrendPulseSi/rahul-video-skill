@@ -1,0 +1,14 @@
+node_modules/
+ui/
+__pycache__/
+*.wav
+*.onnx
+*.bin
+*.skill
+.env*
+*.pem
+*.key
+*.db
+*backup*.json
+accounts-backup/
+.DS_Store
